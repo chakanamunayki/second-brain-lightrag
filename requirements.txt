@@ -1,0 +1,7 @@
+lightrag-hku>=1.4.13
+litellm>=1.82.0
+fastapi>=0.110.0
+uvicorn>=0.29.0
+httpx>=0.28.0
+pydantic>=2.0.0
+numpy>=1.26.0
